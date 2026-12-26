@@ -12,3 +12,7 @@ The assistant saves me time and helps me not to miss important messages, deadlin
 
 ## What I learned
 In the Building AI course I learned how AI systems use data, how machine learning models are trained and tested, and why it is important to check the results. I want to use AI in a helpful and responsible way, always with a human making the final decision.
+
+
+## Summary
+Max is my personal AI assistant who helps me search for part-time work from home, watch my messages, prepare drafts I approve, find free competitions, learn new things and remember my plans and deadlines. I make the final decisions, so nothing is sent, bought or published without my approval.
