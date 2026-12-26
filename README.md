@@ -15,4 +15,5 @@ In the Building AI course I learned how AI systems use data, how machine learnin
 
 
 ## Summary
+
 Max is my personal AI assistant who helps me search for part-time work from home, watch my messages, prepare drafts I approve, find free competitions, learn new things and remember my plans and deadlines. I make the final decisions, so nothing is sent, bought or published without my approval.
